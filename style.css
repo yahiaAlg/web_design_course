@@ -1,0 +1,14 @@
+p {
+  color: black;
+  font-size: x-large;
+}
+li {
+  color: aquamarine;
+  font-size: x-large;
+}
+.titrage {
+  color: black;
+  font-family: monospace;
+  font-size: smaller;
+  text-decoration: underline;
+}
